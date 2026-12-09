@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', 'Inter', 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+  }
+
+  body {
+    background-color: #F4F8FF;
+    color: #0F172A;
+  }
+}
+
+@layer utilities {
+  .bg-brand-gradient {
+    background: linear-gradient(135deg, #0B1F45 0%, #163774 52%, #2563EB 100%);
+  }
+
+  .bg-sky-glow {
+    background: radial-gradient(circle at top right, rgba(56, 189, 248, 0.16), transparent 60%);
+  }
+}
